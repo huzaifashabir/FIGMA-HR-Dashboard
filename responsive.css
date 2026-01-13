@@ -1,0 +1,110 @@
+@media screen and (max-width: 1240px) {
+  .two-cards {
+    flex-direction: column;
+  }
+  .big-card {
+    justify-content: space-between;
+  }
+}
+@media screen and (max-width: 1050px) {
+  .three-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .dashboard-wrapper {
+    grid-template-columns: 150px 1fr;
+  }
+  .sidebar .menu-main .menu-items a,
+  .sidebar .menu-main .menu-items i {
+    font-size: 12px;
+  }
+  .sidebar .menu-main .menu-items {
+    gap: 15px;
+  }
+  .sidebar .menu-main {
+    padding-left: 20px;
+  }
+}
+/* TABLET  */
+@media screen and (max-width: 834px) {
+  .three-cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .sidebar .menu-main .menu-items a {
+    display: none;
+  }
+  .sidebar .menu-main {
+    padding-left: 0px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  .sidebar .menu-main .menu-items i {
+    margin: 0 auto;
+  }
+  .dashboard-wrapper {
+    grid-template-columns: 100px 1fr;
+  }
+  .sidebar .logo img {
+    width: 70px;
+  }
+  .dashboard-data {
+    grid-template-columns: 100%;
+  }
+  .data-right {
+    display: flex;
+    gap: 16px;
+  }
+  .schedule {
+    margin-top: -2px;
+  }
+  .schedule-all-notification {
+    max-height: 219px;
+    overflow-y: auto;
+  }
+  .blue-card {
+    width: 50%;
+  }
+  .card-bottom {
+    flex-direction: column;
+    align-items: start;
+    gap: 18px;
+  }
+}
+@media screen and (max-width: 730px) {
+  .three-cards {
+    grid-template-columns: repeat(2, 45%);
+  }
+  .header-left .search {
+    width: 100%;
+  }
+  .data-right {
+    flex-direction: column;
+  }
+  .blue-card {
+    width: 80%;
+    margin: 0 auto;
+  }
+}
+@media screen and (max-width: 525px) {
+  .header {
+    flex-direction: column;
+  }
+  .header-right {
+    margin-top: 5px;
+  }
+  .three-cards {
+    grid-template-columns: 80%;
+    text-align: center;
+    justify-content: center;
+  }
+  .two-cards {
+    gap: 5px;
+  }
+  .big-card {
+    gap: 10px;
+    justify-content: space-evenly;
+    padding: 10px;
+  }
+  .dashboard-data {
+    padding: 10px;
+  }
+}
